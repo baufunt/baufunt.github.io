@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My biolink</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<button id="mute" aria-label="Mute or unmute music" hidden><i class="fa-solid fa-volume-high"></i></button>
+<button id="enter">click to enter</button>
+<main class="card" id="card">
+  <div class="pfp" id="pfp"><span id="bio-fallback"></span></div>
+  <h1 id="name"></h1>
+  <p id="type"></p>
+  <nav class="links" id="links"></nav>
+  <p id="msg" aria-live="polite"></p>
+</main>
+<script src="js/config.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
